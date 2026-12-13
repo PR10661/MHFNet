@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# [MHFNet: Mamba-driven Hierarchical Fusion Network for High-Resolution Image Restoration (MM Asia 2026)]
-=======
 # [MHFNet: Mamba-driven Hierarchical Fusion Network for High-Resolution Image Restoration (MM Asia 2026)]
 ## Citing  
 Please cite our paper(s) if you find this repository useful.
@@ -23,4 +20,3 @@ location = {Hanoi, Vietnam},
 series = {MMAsia '26}
 }
 ``` 
->>>>>>> 9cf1109 (Update README.md)
